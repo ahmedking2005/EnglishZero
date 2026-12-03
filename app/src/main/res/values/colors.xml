@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ez_blue">#007AFF</color>
+    <color name="ez_green">#34C759</color>
+    <color name="ez_red">#FF3B30</color>
+    <color name="ez_text">#1A1A2E</color>
+    <color name="ez_bg">#F2F2F7</color>
+</resources>

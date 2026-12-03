@@ -1,0 +1,11 @@
+*.iml
+.gradle/
+.gradle-user-home/
+local.properties
+keystore.properties
+signing/
+build/
+app/build/
+.idea/
+*.apk
+!gradle/wrapper/gradle-wrapper.jar

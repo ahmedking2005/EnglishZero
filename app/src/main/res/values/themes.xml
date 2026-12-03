@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EnglishZero" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">@font/inter</item>
+        <item name="android:windowBackground">@color/ez_bg</item>
+        <item name="android:statusBarColor">#FFF2F2F7</item>
+        <item name="android:navigationBarColor">#FFF2F2F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/ez_blue</item>
+    </style>
+</resources>
